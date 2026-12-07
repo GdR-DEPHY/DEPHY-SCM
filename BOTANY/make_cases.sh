@@ -16,6 +16,9 @@ list_sim="MNH30H "
 # TEST ARPEGE NUDGING
 list_sim="REF MNH NUDGINGABOVE"
 
+# RUN 60H cases for Nicolas Nanou
+list_sim="MNH60H "
+
 cd .. && source setenv && cd - > /dev/null 2>&1
 
 for sim in $list_sim ; do
