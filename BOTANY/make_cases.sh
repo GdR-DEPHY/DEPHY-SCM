@@ -13,6 +13,9 @@ list_sim="NUDGINGABOVE"
 list_sim="REF SHORT RADFRC ALLFRC SFCFRC MNH"
 list_sim="REF "
 
+# RUN 60H cases for Nicolas Nanou
+list_sim="MNH60H "
+
 cd .. && source setenv && cd - > /dev/null 2>&1
 
 for sim in $list_sim ; do
